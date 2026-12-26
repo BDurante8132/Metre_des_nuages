@@ -1,29 +1,32 @@
-# Metre_des_nuages
-# Mentions légales et politique de confidentialité
+# Le Mètre des Nuages
 
-Dernière mise à jour : 26 décembre 2026
+**Visualiseur de nuages de points issus de scanners 3D**, conçu par **Bernard Durante**.
 
-## Éditeur
-Bernard Durante, concepteur de l’application « Le Mètre des Nuages ».
-Contact : bernard.durante@ac-toulouse.fr
+Application utilisable directement dans le navigateur : <https://TON-PSEUDO.github.io/metre-des-nuages/>
 
-## Hébergeur
-GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.
+## Fonctions
+- Lecture des nuages E57, LAS, PTS et XYZ
+- Mesures (distances, angles, surfaces, coordonnées, annotations) avec aimant
+- Coupes, contrôle de planéité et export DXF
+- Import de maquettes et d’objets IFC, OBJ et GLB
+- Impression de plans à l’échelle et création de vidéos
+- Sauvegarde de projet
 
-## Vos fichiers
-Les nuages de points, maquettes, objets et projets ouverts dans l’application sont traités dans votre navigateur. Ils ne sont pas transmis à l’éditeur. Les exports (images, vidéos, DXF, projets) sont enregistrés sur votre appareil.
+Les fichiers RCP et RCS doivent d’abord être exportés en E57 depuis Autodesk ReCap.
 
-## Cookies et statistiques
-L’application n’utilise ni cookies, ni publicité, ni outil de mesure d’audience.
+## Utilisation
+Ordinateur avec une version récente de Chrome ou Edge recommandé.
+Les fichiers ouverts sont traités sur votre ordinateur et ne sont pas envoyés à un serveur.
 
-## Données traitées par l’hébergeur
-GitHub peut enregistrer des données de connexion, dont votre adresse IP, à des fins de sécurité et pour respecter ses obligations légales. L’éditeur n’a pas accès à ces journaux. Ce traitement repose sur l’intérêt légitime à fournir un service accessible et sécurisé (article 6.1.f du RGPD).
+## Avertissement
+Les mesures et analyses sont fournies à titre indicatif. Elles doivent être vérifiées sur site avant toute utilisation technique ou contractuelle. Elles ne remplacent pas l’intervention d’un géomètre ou un contrôle normatif.
 
-Ces données peuvent être traitées aux États-Unis. GitHub indique encadrer ces transferts par le cadre de protection des données UE-États-Unis et les clauses contractuelles types. La durée de conservation est définie par GitHub.
-Détails : https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+## Droits
+© 2026 Bernard Durante. Le nom, le logo « Dudule Games », l’avatar et le code propre à l’application ne peuvent pas être réutilisés sans autorisation écrite de l’auteur, sous réserve des droits accordés par les conditions d’utilisation de GitHub.
 
-## Guide vocal
-Le son est désactivé par défaut. Si vous l’activez, la lecture est assurée par la synthèse vocale de votre navigateur. Certaines voix fonctionnent en ligne : le texte lu peut alors être transmis au fournisseur de la voix.
+## Composants tiers
+- three.js : licence MIT
+- mp4-muxer : licence MIT
+- web-ifc : licence MPL 2.0
 
-## Vos droits
-Vous disposez notamment d’un droit d’accès. Contactez l’éditeur à l’adresse ci-dessus, ou GitHub pour les données qu’il traite. 
+Ces composants restent soumis à leurs licences respectives.
